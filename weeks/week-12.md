@@ -1,6 +1,6 @@
 # Week 12
 
-**Opponent:** Team Turf Toe (team 10, 3rd) · **Result:** — · **Final score:** —
+**Opponent:** Team Turf Toe (team 10, 3rd) · **Result:** Won · **Final score:** 158–110
 
 Team: Team Auto Pick · Source: `yahoo_web.py sync 12` (web session),
 fetched 2026-11-27T03:32Z (Thu Nov 26, 9:32 pm CST, during KC @ BUF).
@@ -139,31 +139,73 @@ Opponent: Yahoo 139 / Sleeper ~137 (Burrow 27, Chase 20, Skattebo 17, McBride
 
 ## After
 
-Filled <date> from <source>. (`/week-review`)
+Filled 2026-12-04 from the Yahoo matchup page (`cache/yahoo/matchup_w12.json`;
+the week 12 page parses now that the week is final). Free agents come from
+Sleeper week 12 stats, league-scored. Usage from ffopportunity week 12.
+(`/week-review`, run as step 0 of the week 13 `/start-sit`)
+
+The lineup played matched the recommendation: McCarthy added for McGowan and
+started, Fannin at TE, Patriots DEF added for the Chargers, Diggs and Egbuka
+started. #7 (drop the worse QB on Tuesday) was not done: Ward and McCarthy are
+both still rostered in week 13.
 
 ### Actual results
 
 | Slot | Player | Proj (Yahoo / Sleeper) | Actual | Δ |
 |---|---|---|---|---|
-| | | | | |
+| QB | J.J. McCarthy (add) | 18 / 19.1 | 14 | −4. **22 attempts**, 3 rushes, xFP 13.4. NYG did not need to throw |
+| WR | Chris Olave | 15 / 15.6 | 19 | +4 |
+| WR | Stefon Diggs | 13 / 13.1 | 13 | 0. The personal-absence DNPs were not a factor |
+| WR | Emeka Egbuka | 10 / 9.5 | 20 | +10 |
+| RB | Jonathan Taylor | 14 / 15.5 | 32 | +18 |
+| RB | Ollie Gordon II | 13 / 13.1 | 17 | +4 |
+| TE | Harold Fannin Jr. | 12 / 11.3 | 11 | −1 |
+| W/R/T | Khalil Shakir (locked Thu) | 9 / 7.4 | 6 | −3 |
+| K | Spencer Shrader | 8 / 8.9 | 14 | +6 |
+| DEF | Patriots (add) | 7 / 7.4 | 12 | +5. vs Uiagalelei (Herbert out) |
 
-**Actual total:** — vs projected —. Opponent: — vs projected —.
+**Actual total:** 158 vs projected ~117 (Yahoo). Opponent: 110 vs projected
+139 (Chase 2 on a 22 projection). Bench: **Ward 26**, Strange 10, Dike 8,
+Worthy 0, Cooper 0 (Out), Harvey 0 (IR).
 
 ### Counterfactual
 
+Free-agent numbers are Sleeper, league-scored. Rostered players are Yahoo.
+
 | Started | Pts | Alternative | Pts | Verdict |
 |---|---|---|---|---|
-| McCarthy | | Ward / Geno Smith | | |
-| Fannin at TE | | Strange | | |
-| Patriots DEF | | Chargers / Commanders | | |
-| Diggs | | Dike | | |
-| Egbuka at WR3 | | Dike | | |
+| McCarthy over Ward (#1) | 14 | Ward 26 (bench), Geno Smith 15.5 | | **−12 vs Ward. Miss.** Noise vs Geno. The "against" note named the risk: a 14.5-point dog gets garbage-time volume. Ward threw 36 times with 7 rushes (xFP 17.4) to McCarthy's 22 and 3 (13.4). Ward has now beaten his xFP three straight weeks (19/14.8, 24/17.0, 24/17.4 in ffopportunity's generic scoring) |
+| Fannin at TE (#2) | 11 | Strange 10 | | Noise. Volume call held (Fannin's targets) |
+| Patriots DEF for Chargers (#3) | 12 | Chargers ~0 (vs NE), Commanders 18 (conditional, not triggered) | | **+12 vs the DEF replaced. Hit.** Target met (LAC 16.5). The Herbert conditional resolved correctly: he sat. The Commanders (ranked third, ARI 17.5) outscored the pick by 6 |
+| Diggs (#4) | 13 | Dike 8 | | +5. Hit. Starting through an excused absence was right |
+| Egbuka at WR3 over Dike (#5) | 20 | Dike 8 | | +12. Coin flip, won |
+| Hold RB, K (#6) | Taylor 32, Gordon 17, Shrader 14 | Perine (FA, 9.9 proj), McLaughlin | | Hit. No bench alternative existed at RB |
+| W/R/T: Shakir (uncovered, locked Thu) | 6 | Strange 10, Dike 8 | | Locked before the analysis. No call possible |
 
-**Could it have been won?** —
+**Could it have been won?** Won by 48. Best legal lineup: Ward at QB (+12),
+170–110. Strange (10) could not replace Shakir (6) at flex because Shakir
+locked Thursday. No call decided the week.
 
 ### What to learn
 
-* What the reasoning got right:
-* What it got wrong:
+* What the reasoning got right: the TE volume call (Fannin), the DEF stream
+  (target met, conditional on Herbert resolved the right way), starting Diggs
+  through an excused absence, and the RB/K holds.
+* What it got wrong: the QB call. Both projection sources favored McCarthy by
+  2.7 on average, which sits barely above the noise line, and the case against
+  him (a 14.5-point underdog gets volume) was written down and then outweighed
+  by the implied-total tiebreak. Implied team total predicts a QB's
+  efficiency, but for a big underdog it understates his attempts. Ward has
+  matched or beaten every streaming alternative three weeks running (25 vs
+  Geno 25.4 in week 11, 26 vs McCarthy 14 in week 12).
 * Anything to change in how recommendations are made:
-* Rules confirmed or contradicted this week:
+  * **QB stream tiebreak: implied total is not enough on its own.** Add the
+    expected game script. A starter whose team is a double-digit underdog gets
+    more attempts, so weigh the last two weeks of attempts and xFP before the
+    implied total when the gap is inside about 3. Added to LESSONS rule 3.
+    The QB stream pick is now 0–2 with one noise (−15, 0, −12).
+* Rules confirmed or contradicted this week: rule 2 not tested (no starter
+  sat). Rule 3 pick sub-rule: contradicted again (−12). Rule 5 confirmed at
+  TE (Fannin's volume, noise on points). Rule 7: applied at QB (McCarthy's
+  rushing ceiling) and lost; at WR3, Egbuka won (+12). Rule 8: target met,
+  +12; net +11 over 10 streams. Rule 9: held, +6 over projection.

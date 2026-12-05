@@ -55,7 +55,15 @@ happen before the lock.
   noise line, certainty (immediate add vs claim) decides only between a
   claim and an add. Between immediate adds, break the tie on implied team total
   and wind, then on the last two weeks of xFP. Tally: 0–1 (week 10, −15),
-  then noise (week 11: Ward 25 vs Geno 25.4 and Herbert 26.4).
+  then noise (week 11: Ward 25 vs Geno 25.4 and Herbert 26.4). Week 12: −12
+  (McCarthy 14 over Ward 26; projections favored McCarthy by 2.7).
+* **Game script before implied total (added week 12):** a big underdog's QB
+  gets the attempts. When the projection gap is inside about 3, rank on the
+  last two weeks of pass attempts plus rushes and xFP, and treat a
+  double-digit spread as a plus for the trailing QB's volume. Implied total
+  breaks the tie only after that. Week 12: TEN +14.5, Ward 36 attempts and 7
+  rushes; NYG led, McCarthy threw 22 times. **Sub-rule tally: 0–2, one noise,
+  −27.** One more miss moves the implied-total tiebreak to Retired.
 
 ### 4. Rank every eligible player for every unlocked slot, as one pool
 
@@ -114,7 +122,8 @@ same, so take the higher-variance side of a coin flip at the weakest slots.
 * Tally: not yet graded as a rule. Week 8 cannot grade it: lost by 60, so no
   tiebreak mattered. Week 9: not applied, no coin flip was broken toward ceiling.
   Week 11: applied at flex (Shakir on BUF's 30.5, +3) and TE (Strange over
-  Goedert, noise). +3 so far.
+  Goedert, noise). Week 12: cited at QB (McCarthy's rushing, −12, the
+  projections decided it more than rule 7) and WR3 (Egbuka, +12). +3 so far.
 
 ### 8. Stream DEF every week for ceiling (user decision, 2026-11-07)
 
@@ -129,7 +138,9 @@ Recommend the best one even inside the noise bar.
   weeks 4, 8 and 9 and wrong in week 5. Week 9: Giants 13 vs Commanders 6, +7.
   **Net +6 over 8 streams.** Week 8 confirmed in the `After` section
   (Commanders 13, Browns 3). Week 11: Chargers 1 vs Giants 8, −7. **Net −1
-  over 9 streams.**
+  over 9 streams.** Week 12: Patriots ~12 vs Chargers ~0 (target met, LAC
+  16.5 with a backup QB), +12. **Net +11 over 10 streams.** Target met: +12
+  in 1. Target not met: −7 in 1.
 * **Track separately (added week 11):** streams where a free-agent DEF faced an
   implied total of 18 or under, and streams where none did. In week 11 none did
   (best was NYJ 19.75), and the stream lost 7. Say in the Before section which
