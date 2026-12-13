@@ -24,6 +24,7 @@ move that prevents a 0. Run `lineup_check.py` before any analysis.
   Tue/Wed was not carried out. Lamar was still at QB on Thu Nov 12.
 * Week 10: confirmed. Geno was added for Lamar before the Sunday lock (+5 vs a 0).
 * Week 11: confirmed. Two zero slots (Fannin bye, Robinson IR) fixed Saturday night, +4 and +3 vs a 0.
+* Week 13: confirmed. Two bye zeros (Taylor, Shrader) fixed Friday, +11 and +10 vs a 0.
 
 ### 2. Choose the fallback as if the questionable starter is out, and put it in now
 
@@ -36,7 +37,8 @@ If the starter clears, swap back.
   on Wednesday; Egbuka Out, Cooper 22, margin of victory). Confirmed week 8
   (Shakir in for Egbuka on Wednesday; Egbuka inactive).
 * Tally: 1 miss (−14), 3 hits (+22, +11, +6). Week 10: Shakir in for Cooper
-  (Q), and Cooper was Out.
+  (Q), and Cooper was Out. Week 13: Schultz in for Fannin (Q, concussion),
+  Fannin swapped back when cleared, +10 over leaving the fallback in.
 
 ### 3. The waiver wire is the backup QB
 
@@ -62,8 +64,17 @@ happen before the lock.
   last two weeks of pass attempts plus rushes and xFP, and treat a
   double-digit spread as a plus for the trailing QB's volume. Implied total
   breaks the tie only after that. Week 12: TEN +14.5, Ward 36 attempts and 7
-  rushes; NYG led, McCarthy threw 22 times. **Sub-rule tally: 0–2, one noise,
-  −27.** One more miss moves the implied-total tiebreak to Retired.
+  rushes; NYG led, McCarthy threw 22 times. Week 13: −13 (McCarthy 17 over
+  Ward 30). The volume tiebreak was right about volume (McCarthy 34
+  attempts, xFP 20.2 vs 14.3) and wrong about points. **Sub-rule tally: 0–3,
+  one noise, −40. The implied-total, game-script and weather tiebreaks are
+  retired (see Retired).**
+* **Recent production (added week 13, low confidence):** streaming QBs
+  inside the noise line are a coin flip. Break it on actual league points
+  over the last four games, not on the matchup. Before dropping one of two
+  rostered QBs, compare their last four games. Origin: Ward outscored or
+  matched the pick three times running and beat his xFP by 5–12 each game.
+  Tally: not yet graded.
 
 ### 4. Rank every eligible player for every unlocked slot, as one pool
 
@@ -105,6 +116,7 @@ before lock.
 
 * Origin: week 2 (Worthy claim cleared Saturday, flex never re-examined,
   Dowdle 6 vs Worthy 13).
+* Week 13: "Fannin back to TE if cleared" written and followed, +10.
 * Tally: 1 miss (−7), 2 confirmed. Week 10: "Fannin to TE if active" was
   written as a conditional and followed (+8). Week 8: the Robinson claim cleared and
   Harvey went on IR on Oct 31. The user re-ran the slots (Fannin to flex),
@@ -139,8 +151,9 @@ Recommend the best one even inside the noise bar.
   **Net +6 over 8 streams.** Week 8 confirmed in the `After` section
   (Commanders 13, Browns 3). Week 11: Chargers 1 vs Giants 8, −7. **Net −1
   over 9 streams.** Week 12: Patriots ~12 vs Chargers ~0 (target met, LAC
-  16.5 with a backup QB), +12. **Net +11 over 10 streams.** Target met: +12
-  in 1. Target not met: −7 in 1.
+  16.5 with a backup QB), +12. **Net +11 over 10 streams.** Week 13:
+  Bengals 4 vs Patriots 2, +2 (target met, CLE 16.8). **Net +13 over 11
+  streams.** Target met: +14 in 2. Target not met: −7 in 1.
 * **Track separately (added week 11):** streams where a free-agent DEF faced an
   implied total of 18 or under, and streams where none did. In week 11 none did
   (best was NYJ 19.75), and the stream lost 7. Say in the Before section which
@@ -154,6 +167,7 @@ Change kickers only for a bye, a dome-vs-wind gap, or a large implied-total gap.
 * Origin: add/drop review. Five K moves, net about +11, all from the week 6 bye cover.
 * Tally: wk2 −9 (1-point gap, variance), wk6 +16 (bye), wk7 0, wk8 −6
   (rest-of-season bet; Shrader 1, Bates 7). Confirmed week 8. Week 9: Shrader held, 16. Week 10: held, 8. Week 11: locked Thursday (3), no call.
+  Week 13: McLaughlin for Shrader (bye), +10 vs the 0. Myers (FA) 13, +3, noise-tier.
 
 ### 10. Judge RBs in full PPR on targets per game, not snap share
 
@@ -198,6 +212,11 @@ Lamar +29, Cooper for Egbuka +22, Harvey and Gordon for Achane +18. Those are
 rules 1–3.
 
 ## Retired
+
+* **Implied total, game script and weather as QB stream tiebreaks** (weeks
+  10, 12 and the week 13 log). 0–3 with one noise, −40. Each picked against
+  Ward, who outscored the pick each time. Replaced by recent production
+  (rule 3), which is itself unproven.
 
 * **Treat Sutton's projections skeptically** (week 4). Sutton was dropped in week 8.
 * **DEF correlation with my own players as a tiebreaker** (weeks 1 and 7). It
