@@ -13,7 +13,11 @@ The project reads league data and recommends waiver pickups and weekly lineups.
 **All roster moves are made by hand in the Yahoo app.** The Yahoo API is
 read-only, and no code here should attempt writes. Recommend, don't execute.
 
-## Status, 2026-12-12
+## Status, 2026-12-19
+
+**The season is over.** Finished 3–11, 10th of 10. Yahoo shows "Bye" for us in
+weeks 15, 16 and 17 (checked 2026-12-19), so there is no lineup to set unless the
+commissioner adds a consolation matchup.
 
 Check this table before trusting anything below. Update the date when it changes.
 
@@ -25,8 +29,8 @@ Check this table before trusting anything below. Update the date when it changes
 | FantasyPros | **Unusable here** (no key) | Free tier only covers the top 10 per position anyway |
 | QBERT (`qbert()`) | **Broken**, parse error on 2026-11-07 | Silver Bulletin changed the post layout. Fix or skip |
 | Sleeper, nflverse, ffopportunity, ESPN lines, Open-Meteo | Working | See "External data sources" |
-| Yahoo matchup page, current week | Working again since week 13 | Week 12 breakage (no lineup tables) is gone; `sync 14` wrote all three files |
-| `weeks/` | week 13 After filled 2026-12-12 (won 95–65; 3–10, out of the playoffs) | `week-14.md` Before written Sat Dec 12; week 14 is the last regular-season week |
+| Yahoo matchup page, current week | **Fails on a bye week** | `sync 15` writes `my-roster.json`, then stops: `parse_matchup` finds only one team. `opponent-roster.json` is still week 14. Free agents for week 15 were fetched separately. Weeks with an opponent parse fine |
+| `weeks/` | week 14 After filled 2026-12-19 (lost 129–142) | `week-15.md` holds paper picks only; no opponent |
 
 ## League data: the Yahoo web session
 

@@ -1,6 +1,6 @@
 # Week 14
 
-**Opponent:** Pipefitters 309 (team 7) · **Result:** — · **Final score:** —
+**Opponent:** Pipefitters 309 (team 7) · **Result:** Lost · **Final score:** 129–142
 
 Team: Team Auto Pick (3–10, out of the playoff race; week 14 is the last
 regular-season week) · Source: `yahoo_web.py sync 14` (web session), fetched
@@ -130,32 +130,62 @@ no starter out, on bye or locked at 0. Yahoo projects 113 vs 120.
 
 ## After
 
-Filled <date> from <source>. (`/week-review`)
+Filled 2026-12-19 from the Yahoo matchup page (official scores). Players not on
+either roster are Sleeper week 14 stats scored under league rules, marked (S).
 
 ### Actual results
 
-| Slot | Player | Proj (Yahoo / Sleeper) | Actual | Δ |
+| Slot | Player | Proj (Yahoo / Sleeper) | Actual | Δ (vs Yahoo) |
 |---|---|---|---|---|
-| | | | | |
+| QB | Joe Milton | 18 / 17.6 | 1 | −17 (10 of 18, 69 yards, INT; 35 of 46 snaps) |
+| WR | Chris Olave | 14 / 13.3 | 27 | +13 (11 targets, 146 yards, TD; xFP 19.3) |
+| WR | Stefon Diggs | 12 / 12.0 | 8 | −4 (5 targets) |
+| WR | Emeka Egbuka | 10 / 10.4 | 8 | −2 (6 targets) |
+| RB | Jonathan Taylor | 17 / 17.6 | 22 | +5 (31 carries, 4 targets) |
+| RB | RJ Harvey | 8 / 8.7 | 14 | +6 (7 targets on 23 of 63 snaps) |
+| TE | Harold Fannin Jr. | 10 / 10.1 | 16 | +6 (7 targets) |
+| W/R/T | Khalil Shakir | 9 / 9.1 | 21 | +12 (9 catches on 9 targets, TD) |
+| K | Chase McLaughlin | 8 / 8.1 | 3 | −5 (no field goal attempts) |
+| DEF | Jaguars | 7 / 7.3 | 9 | +2 (9 points allowed, 3 sacks, INT) |
 
-**Actual total:** — vs projected —. Opponent: — vs projected —.
+**Actual total:** 129 vs projected 113. Opponent: 142 vs projected 120 (Darnold 39).
 
 ### Counterfactual
 
 | Started | Pts | Alternative | Pts | Verdict |
 |---|---|---|---|---|
-| Taylor, Harvey at RB | | Gordon / Singletary / Estime | | |
-| Milton | | McCarthy / Mayfield / Geno | | |
-| Jaguars DEF | | Bengals / Browns | | |
-| Shakir at flex | | Cooper / Tre Tucker | | |
-| Diggs | | Cooper | | |
-| Fannin, McLaughlin | | Strange / Gay | | |
+| Harvey for Gordon (D) at RB | 14 | Gordon | 0 | +14. Hit (rules 1 and 2) |
+| Taylor back from the bye | 22 | Singletary | 1 | +21. Obvious, not scored as a call |
+| Harvey over free-agent RBs | 14 | Sanders 22.7, Allen 8.3, Estime 0.8 (S) | 22.7 | −9 vs Sanders. Miss, coin flip |
+| **Milton at QB** | 1 | **Mayfield 36.2** (S). Also Nix 19.2, Geno 15.4, McCarthy 14.1; Herbert 38.6 | 36.2 | **−35. Miss. Decided the week** |
+| Jaguars DEF | 9 | Bengals 15 (dropped), Browns 7 (S) | 15 | −6 vs the DEF replaced. Miss. +2 vs the Browns |
+| Shakir at flex | 21 | Cooper 4 (bench), Tucker 19.7 (S) | 4 | +17. Hit |
+| Diggs at WR | 8 | Cooper | 4 | +4. Hit |
+| Fannin at TE | 16 | Strange (S) | 0 | +16. Hit |
+| McLaughlin at K | 3 | Gay 14, Shrader 9 (S) | 14 | −11. Miss inside the noise line (rule 9) |
 
-**Could it have been won?** —
+No slot went unexamined. The best bench score was Schultz, 6.
+
+**Could it have been won?** Not from the roster: the lineup played was already
+the best legal one (129). Yes on the QB add. Mayfield makes it about 164–142.
+Nix or Geno also wins (about 147 and 143), and keeping McCarthy is about a tie.
+No other single call closes the 13-point gap.
 
 ### What to learn
 
-* What the reasoning got right:
-* What it got wrong:
-* Anything to change in how recommendations are made:
-* Rules confirmed or contradicted this week:
+* What the reasoning got right: the RB zero check, and every hold except the
+  kicker. Harvey's targets (7) and Shakir's (9) both carried over from week 13.
+* What it got wrong: the QB stream, for the fourth time in five. The new
+  recent-production tiebreak did not really decide it. Milton (17.5) and
+  Mayfield (17.2) tied on the four-game average, and the tie then went to
+  projection and ceiling. That average was one 37-point game: Milton's other
+  three were 13, 6 and 14. Mayfield had three of four at 17 or better and the most
+  volume. The Before section wrote both facts down and did not weigh them.
+* Anything to change in how recommendations are made: compare streaming QBs on
+  the **median** of the last four games, not the mean, then on pass attempts.
+  On the numbers in hand that was Mayfield 19, Milton 13.5. Built after one
+  result, so low confidence.
+* Rules confirmed or contradicted this week: rules 1 and 2 confirmed (+14).
+  Rule 3 pick sub-rule missed again (−35). Rule 4 held. Rule 7 at flex, +17.
+  Rule 8: target met, −6. Rule 9: the hold lost 11, inside the noise line.
+* Season: finished 3–11, 10th of 10.

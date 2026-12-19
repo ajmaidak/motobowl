@@ -4,23 +4,23 @@ Every graded lineup call, by type. Net = points the call scored minus what the
 alternative scored, from the `After` sections. Update this when an `After`
 section is filled. Gaps under 2 are noise and count as neither hit nor miss.
 
-Season: week 13 won 95–65, week 12 won 158–110 (week 11 lost 92–103). Close losses: by 2 (week 5), by 1 (week 6), by 14 with no QB (week 9), by 3 (week 10, on the QB stream pick), by 11 (week 11; the best legal lineup won by 1, and the WR3 and DEF coin flips together would have won it).
+Season: finished 3–11, 10th. Week 14 lost 129–142 (the QB stream pick decided it), week 13 won 95–65, week 12 won 158–110 (week 11 lost 92–103). Close losses: by 2 (week 5), by 1 (week 6), by 14 with no QB (week 9), by 3 (week 10, on the QB stream pick), by 11 (week 11; the best legal lineup won by 1, and the WR3 and DEF coin flips together would have won it).
 
 ## By type
 
-Recounted from the rows below on 2026-11-07. Week 9 added 2026-11-12 (the week 9 QB row moved from about −18 to −22). Week 10 added 2026-11-21. Week 11 added 2026-11-26. Week 12 added 2026-12-04. Week 13 added 2026-12-12. Before the recount, the
+Recounted from the rows below on 2026-11-07. Week 9 added 2026-11-12 (the week 9 QB row moved from about −18 to −22). Week 10 added 2026-11-21. Week 11 added 2026-11-26. Week 12 added 2026-12-04. Week 13 added 2026-12-12. Week 14 added 2026-12-19. Before the recount, the
 Availability and Tiebreak rows did not match the rows.
 
 | Type | Calls | Hit | Miss | Noise | Net | Read |
 |---|---|---|---|---|---|---|
-| Availability: fallback for an Out/Q/IR starter | 16 | 12 | 3 | 1 | **+64** | Where the advice earns its keep. Two misses were process (rules 1 and 2). One was an in-game injury (Lamar, week 8, −22) |
+| Availability: fallback for an Out/Q/IR starter | 17 | 13 | 3 | 1 | **+78** | Where the advice earns its keep. Two misses were process (rules 1 and 2). One was an in-game injury (Lamar, week 8, −22) |
 | Unexamined slot (no call made) | 6 | 0 | 6 | 0 | **−53** | Rule 4. The most expensive category. Week 8's points are in the TE row. Week 10's (McGowan) ranked last on projection |
-| WR3 / flex tiebreak between examined players | 25 | 9 | 9 | 7 | −19 | Coin flips. Do not over-invest |
-| DEF stream | 11 | 6 | 4 | 1 | +13 | Vs the DEF replaced (LESSONS rule 8). Streaming for ceiling from week 10. Week 11: no free agent met the 18 target, −7. Week 12: target met, +12. Week 13: target met, +2 |
-| K change | 5 | 2 | 2 | 1 | +11 | All of the gain was bye covers (weeks 6 and 13) |
-| TE | 5 | 1 | 1 | 3 | −9 | Week 8 tiebreak, Strange over Fannin. Week 10 Fannin when active, +8 |
-| QB stream pick (among free agents inside the noise line) | 4 | 0 | 3 | 1 | **−40** | Week 10, Geno over Watson (−15). Week 11, Ward over Geno and Herbert (noise). Week 12, McCarthy over Ward (−12). Week 13, McCarthy over Ward (−13): the game-script tiebreak picked the right volume and the wrong player. Matchup tiebreaks retired |
-| Hold on a projection edge (2+) | 5 | 3 | 2 | 0 | −9 | Week 11: Olave held after a 4-target week (+7); Diggs held over Dike (−4) |
+| WR3 / flex tiebreak between examined players | 27 | 10 | 10 | 7 | −11 | Coin flips. Do not over-invest |
+| DEF stream | 12 | 6 | 5 | 1 | +7 | Vs the DEF replaced (LESSONS rule 8). Streaming for ceiling from week 10. Week 11: no free agent met the 18 target, −7. Week 12: target met, +12. Week 13: target met, +2. Week 14: target met, −6 |
+| K change or hold | 6 | 2 | 3 | 1 | 0 | The bye covers (weeks 6 and 13, +26) paid for everything else |
+| TE | 6 | 2 | 1 | 3 | +7 | Week 8 tiebreak, Strange over Fannin. Week 10 Fannin when active, +8. Week 14 Fannin over Strange, +16 |
+| QB stream pick (among free agents inside the noise line) | 5 | 0 | 4 | 1 | **−75** | Week 10, Geno over Watson (−15). Week 11, Ward over Geno and Herbert (noise). Week 12, McCarthy over Ward (−12). Week 13, McCarthy over Ward (−13): the game-script tiebreak picked the right volume and the wrong player. Matchup tiebreaks retired. Week 14, Milton over Mayfield (−35) |
+| Hold on a projection edge (2+) | 6 | 4 | 2 | 0 | −5 | Week 11: Olave held after a 4-target week (+7); Diggs held over Dike (−4). Week 14: Diggs over Cooper (+4) |
 | Add / claim | 1 | 1 | 0 | 0 | +6 | Robinson for Sutton |
 | Declined add | 3 | 1 | 0 | 2 | 0 | Ferguson (right), Washington and Corum (bench, no cost) |
 | User change (not a recommendation) | 1 | 1 | 0 | 0 | +12 | Fannin to flex, week 8 |
@@ -119,3 +119,11 @@ Availability and Tiebreak rows did not match the rows.
 | 13 | Tiebreak | Shakir at flex | Harvey 16 | +4 | Hit |
 | 13 | Hold | Diggs at WR (14 / 13.1) over Keenan Allen (FA, 8 / 9.2) | Allen 23 (Sleeper) | −17 | Miss on points, right on projection |
 | 11 | Add / claim (update) | Dike for Robinson | Robinson (IR) | — | Week 13: Out, 0. Week 14: IR. Drop candidate |
+| 14 | Availability | Harvey in for Gordon (D) at RB | Gordon 0 | +14 | Hit (rules 1 and 2) |
+| 14 | Tiebreak | Harvey over free-agent RBs | Raheim Sanders 22.7 (Sleeper) | −9 | Miss. Coin flip (8.7 vs 9.1) |
+| 14 | QB stream | Milton added, McCarthy dropped | Mayfield 36.2 (Sleeper); McCarthy 14.1 | −35 | Miss. Decided the week. Tied on the four-game mean, which one game carried |
+| 14 | DEF | Jaguars for Bengals (target met, PIT 15.5) | Bengals 15, Browns 7 (Sleeper) | −6 | Miss |
+| 14 | Tiebreak | Shakir at flex | Cooper 4; Tucker 19.7 (Sleeper) | +17 | Hit (rule 7) |
+| 14 | Hold | Diggs at WR | Cooper 4 | +4 | Hit |
+| 14 | TE | Fannin held | Strange 0 (Sleeper) | +16 | Hit |
+| 14 | K | Hold McLaughlin | Gay 14, Shrader 9 (Sleeper) | −11 | Miss, 1-point gap (variance) |

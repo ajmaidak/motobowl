@@ -25,6 +25,7 @@ move that prevents a 0. Run `lineup_check.py` before any analysis.
 * Week 10: confirmed. Geno was added for Lamar before the Sunday lock (+5 vs a 0).
 * Week 11: confirmed. Two zero slots (Fannin bye, Robinson IR) fixed Saturday night, +4 and +3 vs a 0.
 * Week 13: confirmed. Two bye zeros (Taylor, Shrader) fixed Friday, +11 and +10 vs a 0.
+* Week 14: confirmed. Harvey in for Gordon (D, did not play), +14.
 
 ### 2. Choose the fallback as if the questionable starter is out, and put it in now
 
@@ -74,7 +75,11 @@ happen before the lock.
   over the last four games, not on the matchup. Before dropping one of two
   rostered QBs, compare their last four games. Origin: Ward outscored or
   matched the pick three times running and beat his xFP by 5–12 each game.
-  Tally: not yet graded.
+  Tally: 0–1 (week 14, −35).
+* **Use the median, not the mean (added week 14, low confidence):** Milton
+  (13, 6, 37, 14) and Mayfield (8, 23, 17, 21) tied on the four-game mean, and
+  one game carried Milton's. Milton scored 1, Mayfield 36. Compare medians,
+  then pass attempts. **QB stream picks overall: 0 hits, 4 misses, 1 noise, −75.**
 
 ### 4. Rank every eligible player for every unlocked slot, as one pool
 
@@ -136,6 +141,7 @@ same, so take the higher-variance side of a coin flip at the weakest slots.
   Week 11: applied at flex (Shakir on BUF's 30.5, +3) and TE (Strange over
   Goedert, noise). Week 12: cited at QB (McCarthy's rushing, −12, the
   projections decided it more than rule 7) and WR3 (Egbuka, +12). +3 so far.
+  Week 14: Shakir held at flex (+17 over Cooper), also the no-change default.
 
 ### 8. Stream DEF every week for ceiling (user decision, 2026-11-07)
 
@@ -153,7 +159,8 @@ Recommend the best one even inside the noise bar.
   over 9 streams.** Week 12: Patriots ~12 vs Chargers ~0 (target met, LAC
   16.5 with a backup QB), +12. **Net +11 over 10 streams.** Week 13:
   Bengals 4 vs Patriots 2, +2 (target met, CLE 16.8). **Net +13 over 11
-  streams.** Target met: +14 in 2. Target not met: −7 in 1.
+  streams.** Week 14: Jaguars 9 vs Bengals 15, −6 (target met, PIT 15.5).
+  **Net +7 over 12 streams.** Target met: +8 in 3. Target not met: −7 in 1.
 * **Track separately (added week 11):** streams where a free-agent DEF faced an
   implied total of 18 or under, and streams where none did. In week 11 none did
   (best was NYJ 19.75), and the stream lost 7. Say in the Before section which
@@ -168,6 +175,7 @@ Change kickers only for a bye, a dome-vs-wind gap, or a large implied-total gap.
 * Tally: wk2 −9 (1-point gap, variance), wk6 +16 (bye), wk7 0, wk8 −6
   (rest-of-season bet; Shrader 1, Bates 7). Confirmed week 8. Week 9: Shrader held, 16. Week 10: held, 8. Week 11: locked Thursday (3), no call.
   Week 13: McLaughlin for Shrader (bye), +10 vs the 0. Myers (FA) 13, +3, noise-tier.
+  Week 14: McLaughlin held, 3; Gay (FA) 14, −11, a 1-point projection gap.
 
 ### 10. Judge RBs in full PPR on targets per game, not snap share
 
